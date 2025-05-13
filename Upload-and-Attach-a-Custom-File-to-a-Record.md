@@ -1,5 +1,3 @@
-# Upload and Attach a Custom File to a Record
-
 This example uploads a file to Aprimo and attaches it as a custom additional file to the latest version of the masterfile on a record.
 
 ```ts
